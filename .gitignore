@@ -1,0 +1,26 @@
+# Terraform
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+
+# Python
+**/__pycache__/
+**/.venv/
+**/venv/
+
+# Node
+**/node_modules/
+
+# Credentials
+**/*.pem
+**/*.key
+**/.env
+**/.env.*
+
+# Logs
+**/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
